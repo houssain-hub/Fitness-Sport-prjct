@@ -33,6 +33,9 @@ class CoachingController extends Controller
             'telephone'=>'required',
             'email'=>'required',
             'coach'=>'required',
+            'Weight'=>'',
+            'Height'=>'',
+            'age'=>'',
              
             
          ]);   

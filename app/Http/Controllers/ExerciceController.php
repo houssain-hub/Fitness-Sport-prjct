@@ -8,12 +8,17 @@ use Illuminate\Http\Request;
 class ExerciceController extends Controller
 {
   
+
+    public function __construct()
+    {
+        $this->middleware('auth')->only('create');
+    }
     public function index($categorie=null)
     {
         
         $exercices=array();
         if($categorie==null)
-        {$exercices = exercice::paginate(12);}
+        {$exercices = exercice::all();}
         else {$exercices=exercice::where("categorie","=",$categorie)->get();}
         return view ("exercice.index",compact('exercices'));
         
@@ -34,11 +39,12 @@ class ExerciceController extends Controller
             'exercise_name'=>'required',
             'categorie'=>'required',
             'description'=>'required',
-            'url_image'=>'',
-            'url_video'=>'',
+            'image_url'=>'image' ,
          ]);   
-         
-         
+         if($request->hasFile('image_url')){
+            $formFields['image_url']=$request->file('image_url')->store('exercices','public');
+          }
+        
          
          exercice::create($formFields);
          return redirect()->route('exercice.index')->with('success','votre profile a ete bien ajouter');

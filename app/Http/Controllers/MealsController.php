@@ -9,7 +9,7 @@ class MealsController extends Controller
 {
     public function __construct()
     {
-        $this->middleware('auth')->except('meals.create');
+        $this->middleware('auth')->only('meals.create');
     }
     /**
      * Display a listing of the resource.
@@ -25,7 +25,7 @@ class MealsController extends Controller
      */
     public function create()
     {
-        //
+        return view(('meals.create'));
     }
 
     /**
@@ -33,7 +33,17 @@ class MealsController extends Controller
      */
     public function store(Request $request)
     {
-        //
+        $formFields= $request->validate([
+            'image_meals'=>'required',
+            'meal_name'=>'required',
+            'recipe'=>'required',
+           
+         ]);   
+         
+        
+         
+         meals::create($formFields);
+         return redirect()->route('exercice.index')->with('success','votre profile a ete bien ajouter');
     }
 
     /**

@@ -11,7 +11,7 @@
 <body>
     
 @include('partials.nav')
-<br><br>
+<br><br><br>
 <h1 class="text-center">coaching</h1>
 <hr>
 <div class="container ">

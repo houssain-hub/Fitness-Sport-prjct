@@ -13,5 +13,8 @@ class coaching extends Model
         'telephone',
         'email',
         'coach',
+        'Weight',
+        'Height',
+        'age',
         ];
 }

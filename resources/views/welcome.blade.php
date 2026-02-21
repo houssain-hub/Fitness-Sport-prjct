@@ -4,150 +4,14 @@
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
 
-        <title>Laravel</title>
+        <title>Fitness | home</title>
 
         <!-- Fonts -->
-        <link rel="preconnect" href="https://fonts.bunny.net">
-        <link href="https://fonts.bunny.net/css?family=figtree:400,600&display=swap" rel="stylesheet" />
+        <link rel="stylesheet" href="{{asset('welcome.css')}}">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-9ndCyUaIbzAi2FUVXJi0CjmCapSmO7SnpJef0486qhLnuZ2cdeRhO02iuK6FUUVM" crossorigin="anonymous">
         <!-- Styles -->
-        <style>
-           @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap');
-* {
-	font-family: 'Montserrat', sans-serif;
-}
-body {
-	background: #f1fbff;
-}
-.section-padding {
-	padding: 100px 0;
-}
-.carousel-item {
-	height: 100vh;
-	min-height: 300px;
-}
-span{
-	color: #fb441f;
-}
-.carousel-caption {
-	bottom: 220px;
-	z-index: 2;
-}
-.carousel-caption h5 {
-	font-size: 45px;
-	text-transform: uppercase;
-	letter-spacing: 2px;
-	margin-top: 25px;
-}
-.carousel-caption p {
-	width: 60%;
-	margin: auto;
-	font-size: 18px;
-	line-height: 1.9;
-}
-.carousel-inner:before {
-	content: '';
-	position: absolute;
-	width: 100%;
-	height: 100%;
-	top: 0;
-	left: 0;
-	background: rgba(0, 0, 0, 0.7);
-	z-index: 1;
-}
-.navbar .getstarted {
-	background: #106eea;
-	margin-left: 30px;
-	border-radius: 4px;
-	font-weight: 400;
-	color: #fff;
-	text-decoration: none;
-	padding: .5rem 1rem;
-	line-height: 2.3;
-}
-.navbar-nav a {
-	font-size: 15px;
-	text-transform: uppercase;
-	font-weight: 500;
-}
-.navbar-light .navbar-brand {
-	color: #000;
-	font-size: 25px;
-	text-transform: uppercase;
-	font-weight: bold;
-	letter-spacing: 2px;
-}
-.navbar-light .navbar-brand:focus, .navbar-light .navbar-brand:hover {
-	color: #000;
-}
-.navbar-light .navbar-nav .nav-link {
-	color: #000;
-}
-.navbar-light .navbar-nav .nav-link:focus, .navbar-light .navbar-nav .nav-link:hover {
-	color: #000;
-}
-.w-100 {
-	height: 100vh;
-}
-.navbar-toggler {
-	padding: 1px 5px;
-	font-size: 18px;
-	line-height: 0.3;
-	background: #fff;
-}
-.portfolio .card {
-	box-shadow: 15px 15px 40px rgba(0, 0, 0, 0.15);
-}
-.team .card {
-	box-shadow: 15px 15px 40px rgba(0, 0, 0, 0.15);
-}
-.services .card-body i {
-	font-size: 50px;
-}
-.team .card-body i {
-	font-size: 20px;
-}
-@media only screen and (min-width: 768px) and (max-width: 991px) {
-	.carousel-caption {
-		bottom: 370px;
-	}
-	.carousel-caption p {
-		width: 100%;
-	}
-	.card {
-		margin-bottom: 30px;
-	}
-	.img-area img {
-		width: 100%;
-	}
-}
-@media only screen and (max-width: 767px) {
-	.navbar-nav {
-		text-align: center;
-	}
-	.carousel-caption {
-		bottom: 125px;
-	}
-	.carousel-caption h5 {
-		font-size: 17px;
-	}
-	.carousel-caption a {
-		padding: 10px 15px;
-		font-size: 15px;
-	}
-	.carousel-caption p {
-		width: 100%;
-		line-height: 1.6;
-		font-size: 12px;
-	}
-	.about-text {
-		padding-top: 50px;
-	}
-	.card {
-		margin-bottom: 30px;
-	}
-}
-        </style>
+        
     </head>
     <body class="antialiased">
         <div class="relative sm:flex sm:justify-center sm:items-center min-h-screen bg-dots-darker bg-center bg-gray-100 dark:bg-dots-lighter dark:bg-gray-900 selection:bg-red-500 selection:text-white">
@@ -187,7 +51,7 @@ span{
                 </div>
               </div>
               <div class="carousel-item">
-                <img src="images/home3.jpg"d-block w-100" alt="...">
+                <img src="{{asset('storage/images/home3.jpg')}}"class="d-block w-100" alt="...">
                 <div class="carousel-caption">
                   <h5>Atteignez un niveau supérieur de performance</h5>
                                   <p> Nos entraîneurs dévoués vous fournissent les outils nécessaires pour développer vos compétences et exceller dans votre discipline</p>
@@ -230,7 +94,7 @@ span{
                   <div class="row">
                       <div class="col-md-12">
                           <div class="section-header text-center pb-5">
-                              <h2><span>Our</span> Services</h2>
+                              <h2 class="fa-beat"><span>Our</span> Services</h2>
                           </div>
                       </div>
                   </div>
@@ -238,7 +102,7 @@ span{
                     <div class="col-12 col-md-12 col-lg-4">
                         <div class="card text-white text-center bg-dark pb-2">
                             <div class="card-body">
-                                <i class="bi bi-power"></i>
+                                <i class="fa-solid fa-dumbbell fa-beat" style="color: #ffffff;"></i>
                                 <h3 class="card-title">entrainement</h3>
                                 <p class="lead">L'entraînement est un processus d'amélioration physique, mental ou technique qui vise à développer et à renforcer les compétences, les capacités et les performances dans un domaine spécifique</p>
                                <a href="{{route('exercice.index')}}"> <button  class="btn bg-danger text-dark">let's start</button></a>
@@ -246,9 +110,9 @@ span{
                         </div>
                     </div>
                       <div class="col-12 col-md-12 col-lg-4">
-                          <div class="card text-white text-center bg-dark pb-2">
+                          <div class="card text-white text-center  bg-dark pb-2">
                               <div class="card-body">
-                                <i class="bi bi-people-fill"></i>
+                                <i class="fa-regular fa-clipboard fa-beat" style="color: #ffffff;"></i>
                                   <h3 class="card-title">coaching</h3>
                                   <p class="lead">Le coaching est un processus d'accompagnement personnalisé visant à aider les individus à atteindre leurs objectifs, à maximiser leur potentiel et à développer leurs compétences </p>
                                   <a href="{{route('coaches.index')}}"><button class="btn bg-danger text-dark">See More</button></a>
@@ -261,7 +125,8 @@ span{
                       <div class="col-12 col-md-12 col-lg-4">
                           <div class="card text-white text-center bg-dark pb-2">
                               <div class="card-body">
-                                <i class="bi bi-calculator"></i>
+                                <i class="fa-solid fa-beat fa-calculator" style="color: #ffffff;"></i>
+                                <br><br>
                                   <h3 class="card-title">CALCUL-CALORIES</h3>
                                   <p class="lead">
                                     Le calcul calorique est un processus permettant d'estimer la quantité de calories nécessaires pour maintenir, perdre ou prendre du poids. Les calories sont des unités d'énergie</p>
@@ -291,7 +156,7 @@ span{
                               <div class="img-area mb-4">
                                   <img src="{{asset('storage/coaches/cbum.png')}}" class="img-fluid" alt="">
                               </div>
-                                <h3 class="card-title">John</h3>
+                                <h3 class="card-title">CBUM</h3>
                                 <p class="lead">un coach sportif expérimenté et motivant, qui guide ses clients vers des objectifs de remise en forme spécifiques en utilisant ses connaissances approfondies en nutrition et en entraînement.</p>
                             </div>
                         </div>
@@ -300,10 +165,10 @@ span{
                         <div class="card text-light text-center bg-white pb-2">
                             <div class="card-body text-dark">
                               <div class="img-area mb-4">
-                                  <img src="{{asset('storage/images/emily.jpg')}}" class="img-fluid" alt="">
+                                  <img src="{{asset('storage/coaches/habbat.jfif')}}" class="img-fluid" alt="">
                               </div>
-                                <h3 class="card-title">Emily</h3>
-                                <p class="lead"> une coach professionnelle empathique, spécialisée dans le développement personnel et la gestion de carrière. Elle aide ses clients à identifier leurs objectifs et à élaborer des plans d'action stratégiques .</p>
+                                <h3 class="card-title">Habbat</h3>
+                                <p class="lead"> un coach professionnelle empathique, spécialisée dans le développement personnel et la gestion de carrière connaissances approfondies en nutrition et en entraînement.</p>
                             </div>
                         </div>
                     </div>
@@ -311,10 +176,11 @@ span{
                         <div class="card text-light text-center bg-white pb-2">
                             <div class="card-body text-dark">
                               <div class="img-area mb-4">
-                                  <img src="./images/michael.jpg" class="img-fluid" alt="">
+                                  <img src="{{asset('storage/coaches/Analis Cruzx.png')}}" class="img-fluid" alt="">
+                                  
                               </div>
-                                <h3 class="card-title">Michael</h3>
-                                <p class="lead"> un coach en leadership dynamique, qui aide les individus à développer leurs compétences en leadership et à atteindre leurs objectifs professionnels. Il est réputé pour sa capacité à motiver </p>
+                                <h3 class="card-title">Analis Cruzx</h3>
+                                <p class="lead"> une coach en leadership dynamique, qui aide les individus à développer leurs compétences en leadership et à atteindre leurs objectifs professionnels. Elle est réputé pour sa capacité à motiver </p>
                             </div>
                         </div>
                     </div>
@@ -437,7 +303,7 @@ span{
         
         <!-- All Js -->
         <script src="js/bootstrap.bundle.min.js"></script>
-        <script src="js/script.js"></script>
+        <script src=" {{asset('bootstrap.bundle.min.js')}} "></script>
     </body>
     </html>
     

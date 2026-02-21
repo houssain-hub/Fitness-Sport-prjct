@@ -13,6 +13,7 @@ protected $primaryKey='exercice_id';
     'exercise_name',
     'categorie',
     'description',
-    'url_image',
-    'url_video',];
+    'image_url',
+    'video_url',
+    ];
 }

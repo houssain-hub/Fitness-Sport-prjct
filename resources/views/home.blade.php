@@ -54,6 +54,9 @@
                                     <th scope="col">telephone</th>
                                     <th scope="col">email</th>
                                     <th scope="col">coach selectionner</th>
+                                    <th scope="col">Weight</th>
+                                    <th scope="col">Height</th>
+                                    <th scope="col">Age</th>
                                 </tr>
                             </thead>
                         @foreach ($coachings as $coaching )
@@ -69,6 +72,9 @@
                                     <td> {{$coaching->telephone}} </td>
                                     <td> {{$coaching->email}} </td>
                                     <td>{{$coaching->coach}}</td>
+                                    <td>{{$coaching->Weight}}</td>
+                                    <td>{{$coaching->Height}}</td>
+                                    <td>{{$coaching->age}}</td>
                                 </tr>
                                 
                             </tbody>
